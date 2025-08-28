@@ -1,0 +1,2 @@
+# Machine-Learning-Based-Quadcopter-Simulator-with-Adaptive-Control-of-Roll-Pitch-and-Yaw
+This project demonstrates an AI-driven quadcopter simulator where control signals for roll, pitch, and yaw are predicted entirely by a machine learning model, replacing traditional PID controllers. The simulator generates training data from randomized initial orientations and then trains a model to learn the optimal control strategy.
